@@ -52,8 +52,8 @@
       inputs.home-manager.follows = "home-manager";
     }; 
 
-    quickshell = {
-      url = "github:quickshell-mirror/quickshell/4f508be500dea6e5732cc3d50382a0048b17e7b1";
+    end4nix = {
+      url = "github:zinetin/end4nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
@@ -72,7 +72,7 @@
 
   };
   
-  outputs = {self, catppuccin, craftapps, cosmic-manager, dolphin-overlay, iridium, home-manager, nix-flatpak, nixpkgs, nixos-wsl, spicetify-nix, wallpapers, zen-browser, ...} @inputs: {
+  outputs = {self, home-manager, nix-flatpak, nixpkgs, nixos-wsl, ...} @inputs: {
 
 # Not WSL
     
@@ -84,7 +84,6 @@
         modules = [
           ./nixos/hosts/z-hp255/configuration.nix
           nix-flatpak.nixosModules.nix-flatpak
-          iridium.nixosModules.default
           home-manager.nixosModules.home-manager 
         ];
       };
@@ -97,7 +96,6 @@
         modules = [
           ./nixos/hosts/z-nitro/configuration.nix
           nix-flatpak.nixosModules.nix-flatpak
-          iridium.nixosModules.default
           home-manager.nixosModules.home-manager
         ];
       };

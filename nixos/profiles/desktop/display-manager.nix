@@ -1,4 +1,4 @@
-{config, pkgs, lib, ...}:
+{config, inputs, pkgs, lib, ...}:
 
 let
   sddm-astronaut = (pkgs.sddm-astronaut.override {
@@ -7,7 +7,8 @@ let
 in 
 {
   imports = [
-    ./displays/end4.nix
+    inputs.iridium.nixosModules.default
+    inputs.end4nix.nixosModules.default
   ];
 
   environment.systemPackages = [
@@ -47,6 +48,8 @@ in
 #    };
 
     iridium.enable = config.desktop == "iridium";
+
+    end4.enable = config.desktop == "end4";
   };
 
 

@@ -6,7 +6,7 @@
   ];
 
   programs.iridium = {
-    enable = osConfig.desktop = "iridium";
+    enable = (osConfig.desktop == "iridium");
     # additionalConfig = ./extra.lua;
   };
 }

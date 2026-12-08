@@ -21,7 +21,7 @@ in
     kvantum.enable = !ownQtTheme;
   };
   
-  qt = lib.mkIf !ownQtTheme {
+  qt = lib.mkIf (!ownQtTheme) {
     enable = true;
     platformTheme.name = "qt5ct";
     style.name = "kvantum";
