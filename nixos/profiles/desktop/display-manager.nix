@@ -6,6 +6,10 @@ let
   });
 in 
 {
+  imports = [
+    ./displays/end4.nix
+  ];
+
   environment.systemPackages = [
     sddm-astronaut
   ];

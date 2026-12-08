@@ -1,4 +1,4 @@
-{config, ...}:
+{config, lib, ...}:
 
 {
   environment.sessionVariables = {
@@ -7,6 +7,6 @@
 
   qt = {
     enable = true;
-    platformTheme = "qt5ct";
+    platformTheme = lib.mkIf(config.desktop != "end4") "qt5ct";
   };
 }

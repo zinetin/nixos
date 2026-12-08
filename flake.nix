@@ -52,6 +52,11 @@
       inputs.home-manager.follows = "home-manager";
     }; 
 
+    quickshell = {
+      url = "github:quickshell-mirror/quickshell/4f508be500dea6e5732cc3d50382a0048b17e7b1";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     spicetify-nix = {
       url = "github:Gerg-L/spicetify-nix";
     };

@@ -1,4 +1,4 @@
-{config, inputs, pkgs, ...}:
+{config, osConfig, inputs, pkgs, ...}:
 
 {
   imports = [
@@ -6,7 +6,7 @@
   ];
 
   programs.iridium = {
-    enable = true;
+    enable = osConfig.desktop = "iridium";
     # additionalConfig = ./extra.lua;
   };
 }
