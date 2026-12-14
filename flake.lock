@@ -80,6 +80,47 @@
         "type": "github"
       }
     },
+    "dots-hyprland": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1794714268,
+        "narHash": "sha256-lFtbHO5elWs0OTW9ZYwOHu4uU1ZXx/vNxfBuICPqae8=",
+        "ref": "refs/heads/main",
+        "rev": "21733c3ca7f4edc20faafedea844dc96002c6f7f",
+        "revCount": 6342,
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/end-4/dots-hyprland"
+      },
+      "original": {
+        "rev": "21733c3ca7f4edc20faafedea844dc96002c6f7f",
+        "submodules": true,
+        "type": "git",
+        "url": "https://github.com/end-4/dots-hyprland"
+      }
+    },
+    "end4nix": {
+      "inputs": {
+        "dots-hyprland": "dots-hyprland",
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "quickshell": "quickshell"
+      },
+      "locked": {
+        "lastModified": 1796743973,
+        "narHash": "sha256-GbrVh0ZNRU7nlM2LnnMEVPMCDg9ug4OXMTxbv8M6xEs=",
+        "owner": "zinetin",
+        "repo": "end4nix",
+        "rev": "6e0dad64f9aed3eda76ef1f48f3bd7b7f814f420",
+        "type": "github"
+      },
+      "original": {
+        "owner": "zinetin",
+        "repo": "end4nix",
+        "type": "github"
+      }
+    },
     "flake-compat": {
       "flake": false,
       "locked": {
@@ -351,6 +392,7 @@
     "quickshell": {
       "inputs": {
         "nixpkgs": [
+          "end4nix",
           "nixpkgs"
         ]
       },
@@ -375,6 +417,7 @@
         "cosmic-manager": "cosmic-manager",
         "craftapps": "craftapps",
         "dolphin-overlay": "dolphin-overlay",
+        "end4nix": "end4nix",
         "home-manager": "home-manager",
         "iridium": "iridium",
         "nix-flatpak": "nix-flatpak",
@@ -382,7 +425,6 @@
         "nixos-wsl": "nixos-wsl",
         "nixpkgs": "nixpkgs_4",
         "plasma-manager": "plasma-manager",
-        "quickshell": "quickshell",
         "spicetify-nix": "spicetify-nix",
         "wallpapers": "wallpapers_2",
         "zen-browser": "zen-browser"
