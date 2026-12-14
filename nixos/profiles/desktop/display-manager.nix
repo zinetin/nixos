@@ -35,6 +35,11 @@ in
          sed -i 's/pub const SSD_HEIGHT: i32 = 36;/pub const SSD_HEIGHT: i32 = 0;/g' \
          src/shell/element/window.rs
          '';
+
+         env = (oldAttrs.env or {}) // {
+           CARGO_PROFILE_RELEASE_LTO = "thin";
+           CARGO_PROFILE_RELEASE_CODEGEN_UNITS = "16";
+         };
          });
      })
   ];
