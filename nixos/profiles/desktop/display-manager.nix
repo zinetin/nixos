@@ -21,7 +21,7 @@ in
   services = {
     xserver.enable = true;
     libinput.enable = true;
-    xserver.desktopManager.cinnamon.enable = config.desktop == "cinnamon";
+    desktopManager.cinnamon.enable = config.desktop == "cinnamon";
   };
 
 # Hopefully get rid of animations in cosmic

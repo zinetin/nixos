@@ -29,6 +29,8 @@
     reaper
     shotcut
     steam
+
+    (callPackage ../../../pkgs/monochrome.tf.nix {})
   ];
 
   programs = {

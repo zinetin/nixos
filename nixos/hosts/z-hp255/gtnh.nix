@@ -71,7 +71,7 @@ in
       services.xserver.displayManager.lightdm.enable  = lib.mkForce false;
       services.desktopManager.cosmic.enable           = lib.mkForce false;
       services.desktopManager.plasma6.enable          = lib.mkForce false;
-      services.xserver.desktopManager.cinnamon.enable = lib.mkForce false;
+      services.desktopManager.cinnamon.enable = lib.mkForce false;
       programs.hyprland.enable                        = lib.mkForce false;
 
       # Desktop-only services a server doesn't need
@@ -103,7 +103,7 @@ in
       services.openssh = {
         enable = true;
         settings = {
-          PasswordAuthentication = false;   # add your key to users.users.<you>.openssh.authorizedKeys.keys
+          PasswordAuthentication = true;   # add your key to users.users.<you>.openssh.authorizedKeys.keys
           PermitRootLogin = "no";
         };
       };

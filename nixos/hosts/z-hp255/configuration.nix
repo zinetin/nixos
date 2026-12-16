@@ -8,6 +8,7 @@
   imports =
     [
       ./hardware-configuration.nix
+      ./gtnh.nix
 
       ../../profiles/desktop/configuration.nix
     ];
