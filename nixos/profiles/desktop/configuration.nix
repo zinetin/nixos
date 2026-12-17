@@ -8,6 +8,8 @@
     ./display-manager.nix
     ./firewall.nix
     ./hardware-configuration.nix
+    ./options.nix
+    ./packages.nix
     ./services.nix
     ./users.nix
   ];

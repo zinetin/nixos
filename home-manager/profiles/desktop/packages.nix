@@ -17,6 +17,7 @@
     krita
     libreoffice-qt-stable
     nicotine-plus
+    noisetorch
     obsidian
     (olympus.override { celesteWrapper = "steam-run"; })
     osu-lazer-bin
@@ -24,11 +25,14 @@
     prismlauncher
     proton-vpn
     puddletag
+    pulseaudio
+    q4wine
     qbittorrent
     r2modman
     reaper
     shotcut
     steam
+    wl-clipboard
 
     (callPackage ../../../pkgs/monochrome.tf.nix {})
   ];

@@ -15,6 +15,11 @@
       inputs.home-manager.follows = "home-manager";
     };
 
+    disko = {
+      url = "github:nix-community/disko";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     dolphin-overlay = {
       url = "github:rumboon/dolphin-overlay";
     };
@@ -110,6 +115,16 @@
           ./nixos/hosts/z-nitro-wsl/configuration.nix
           nix-flatpak.nixosModules.nix-flatpak
           nixos-wsl.nixosModules.wsl
+          home-manager.nixosModules.home-manager
+        ];
+      };
+# IONOS VPS
+      z-ionos = nixpkgs.lib.nixosSystem {
+        system = "x86_64-linux";
+        specialArgs = { inherit inputs; };
+        modules = [
+          ./nixos/hosts/z-ionos/configuration.nix
+          inputs.disko.nixosModules.disko
           home-manager.nixosModules.home-manager
         ];
       };

@@ -23,4 +23,12 @@
   fonts.packages = with pkgs; [
     poppins
   ];
+
+  program = {
+    steam = {
+      enable = true;
+      remotePlay.openFirewall = true;
+      dedicatedServer.openFirewall = true;
+    };
+  };
 }

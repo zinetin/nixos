@@ -3,21 +3,8 @@
 {
   options = {
     desktop = lib.mkOption {
-      type = lib.types.enum [ "cosmic" "plasma" "halley" "iridium" "cinnamon" "end4" ];
-      default = "end4";
+      type = lib.types.enum [ "cosmic" "plasma" "halley" "iridium" "cinnamon" "end4" "minimal" ];
+      default = "minimal";
     };
-  };
-
-  config = {
-    specialisation.cosmic.configuration = {
-      desktop = lib.mkForce "cosmic";
-    };
-    specialisation.plasma.configuration = {
-      desktop = lib.mkForce "plasma";
-    };
-    specialisation.cinnamon.configuration = {
-      desktop = lib.mkForce "cinnamon";
-    };
-
   };
 }

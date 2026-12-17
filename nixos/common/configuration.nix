@@ -1,7 +1,7 @@
 {config, pkgs, inputs, ...}:
 
 {
-  # Import other files in common to keep root.nix clean
+  # Import other files in common to keep configuration.nix clean
   imports = 
   [
     ./appearance.nix
@@ -18,6 +18,8 @@
   console = {
     keyMap = "us";
   };
+
+  zramSwap.enable = true;
 
   home-manager.backupFileExtension = "hm-bak";
 
