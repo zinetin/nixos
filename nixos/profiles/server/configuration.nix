@@ -5,6 +5,8 @@
   [
     ../../common/configuration.nix
 
+    ./services/default.nix
+
     ./packages.nix
     ./services.nix
     ./users.nix
