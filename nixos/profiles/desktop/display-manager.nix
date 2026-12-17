@@ -19,7 +19,7 @@ in
   services.desktopManager.cosmic.enable = config.desktop == "cosmic";
 
   services = {
-    xserver.enable = true;
+    xserver.enable = config.desktop != "minimal";
     libinput.enable = true;
     desktopManager.cinnamon.enable = config.desktop == "cinnamon";
   };

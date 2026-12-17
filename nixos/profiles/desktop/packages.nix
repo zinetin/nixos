@@ -1,4 +1,4 @@
-{config, pkgs, ...}:
+{config, inputs, pkgs, ...}:
 
 {
   environment.systemPackages = with pkgs; [
@@ -10,21 +10,40 @@
     kdePackages.kio-fuse
     kdePackages.kio-extras
     kdePackages.kimageformats
-    kdePackages.kService
+    kdePackages.kservice
     kdePackages.ffmpegthumbs
     kdePackages.qt6ct
     kdePackages.qtstyleplugin-kvantum
     kdePackages.qtsvg
     libsForQt5.qtstyleplugin-kvantum
     ly
+    mpv
     os-prober
+    pulseaudio
+    qt6.qtmultimedia
+    spice-gtk 
+    udisks2
+    vial
+    wineWow64Packages.stable
+    winetricks
   ];
 
   fonts.packages = with pkgs; [
     poppins
   ];
 
-  program = {
+  programs = {
+    appimage = {
+      enable = true;
+      binfmt = true;
+      package = pkgs.appimage-run.override {
+        extraPkgs = pkgs: [
+          pkgs.libepoxy
+          pkgs.mpv
+        ];
+      };
+    };
+
     steam = {
       enable = true;
       remotePlay.openFirewall = true;

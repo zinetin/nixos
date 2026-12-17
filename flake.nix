@@ -114,7 +114,6 @@
         modules = [
           ./nixos/hosts/z-nitro-wsl/configuration.nix
           nix-flatpak.nixosModules.nix-flatpak
-          nixos-wsl.nixosModules.wsl
           home-manager.nixosModules.home-manager
         ];
       };

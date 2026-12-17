@@ -2,10 +2,12 @@
 
 {
   imports = [
+    inputs.nix-flatpak.homeManagerModules.nix-flatpak
   ];
 
   home.packages = with pkgs; [
     anki
+    bluetui
     chromium
     discord
     feishin
@@ -16,6 +18,7 @@
     kitty
     krita
     libreoffice-qt-stable
+    libnotify
     nicotine-plus
     noisetorch
     obsidian

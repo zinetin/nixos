@@ -1,4 +1,4 @@
-{config, ...}:
+{config, lib, pkgs, ...}:
 
 {
   imports = [
@@ -13,4 +13,11 @@
     ./spicetify.nix
     ./zen.nix
   ];
+
+  home.activation = {
+    kbuildsycoca = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
+      XDG_MENU_PREFIX=plasma- ${pkgs.kdePackages.kservice}/bin/kbuildsycoca6 --noincremental || true
+      '';
+  };
+
 }

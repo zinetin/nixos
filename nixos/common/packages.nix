@@ -11,45 +11,25 @@
     fish
     gcc
     git
+    htop
     iptables
     meson
-    mpv
+    ncdu
     neovim 
     ninja
     openssl
     p7zip
     pkg-config
-    qt6.qtmultimedia
-    pulseaudio
     python3
     rclone
+    rsync
     rustc
-    spice-gtk 
-    udisks2
     unzip
-    vial
-    wineWow64Packages.stable
-    winetricks
     wget
   ];
 
-  services.flatpak.packages = [];
-
-
   programs = {
     fish.enable = true;
-
-    appimage = {
-      enable = true;
-      binfmt = true;
-      package = pkgs.appimage-run.override {
-        extraPkgs = pkgs: [
-          pkgs.libepoxy
-          pkgs.mpv
-        ];
-      };
-    };
-
     nix-ld = {
       enable = true;
       libraries = with pkgs; [

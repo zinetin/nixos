@@ -1,7 +1,11 @@
-{config, pkgs, ...}:
+{config, inputs, pkgs, ...}:
 
 {
   home-manager = {
-    sharedModules = [ ../../../home-manager/profiles/desktop/home.nix ];
+    sharedModules = [
+      inputs.plasma-manager.homeModules.plasma-manager
+      inputs.craftapps.homeManagerModules.default
+      ../../../home-manager/profiles/desktop/home.nix
+    ];
   };
 }
