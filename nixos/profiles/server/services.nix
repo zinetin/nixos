@@ -8,6 +8,4 @@
       PermitRootLogin = "prohibit-password";
     };
   };
-
-  users.users.root.openssh.authorizedKeys.keys = keys;
 }

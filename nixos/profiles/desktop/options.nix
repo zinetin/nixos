@@ -7,6 +7,9 @@
     cosmic.configuration.desktop = lib.mkForce "cosmic";
     plasma.configuration.desktop = lib.mkForce "plasma";
     cinnamon.configuration.desktop = lib.mkForce "cinnamon";
-    minimal.configuration.desktop = lib.mkForce "minimal";
+    minimal.configuration = {
+      desktop = lib.mkForce "minimal";
+      xdg.portal.config.common.default = "*";
+    };
   };
 }
