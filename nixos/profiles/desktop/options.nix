@@ -9,7 +9,7 @@
     cinnamon.configuration.desktop = lib.mkForce "cinnamon";
     minimal.configuration = {
       desktop = lib.mkForce "minimal";
-      xdg.portal.config.common.default = "*";
+      services.flatpak.enable = lib.mkForce false;
     };
   };
 }

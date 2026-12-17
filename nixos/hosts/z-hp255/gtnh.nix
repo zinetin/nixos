@@ -56,6 +56,9 @@ in
     inheritParentConfig = true;
 
     configuration = {
+
+      xdg.portal.enable = lib.mkForce false;
+
       system.nixos.tags = [ "gtnh-server" ];
 
       # ── Strip the graphical stack ──────────────────────────────────────
