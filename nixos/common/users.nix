@@ -18,7 +18,7 @@
   # Define users
   users.users.zinetin = {
     isNormalUser = true;
-    extraGroups = [ "wheel" "networkmanager" "video" "input" "docker" "libvirtd" "kvm" "plugdev"];
+    extraGroups = [ "wheel" "networkmanager" "video" "input" "docker" "libvirtd" "kvm" "plugdev" "cdrom" ];
   };
 
   users.users.iridium = {

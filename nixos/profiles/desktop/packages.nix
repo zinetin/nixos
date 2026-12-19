@@ -3,6 +3,7 @@
 {
   environment.systemPackages = with pkgs; [
     anydesk
+    handbreak
     hyprland
     inputs.zen-browser.packages."${pkgs.stdenv.hostPlatform.system}".default
     kdePackages.ark
@@ -17,7 +18,11 @@
     kdePackages.qtsvg
     libsForQt5.qtstyleplugin-kvantum
     ly
+<<<<<<< Updated upstream
     mpv
+=======
+    makemkv
+>>>>>>> Stashed changes
     os-prober
     pulseaudio
     qt6.qtmultimedia
