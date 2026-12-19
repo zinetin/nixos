@@ -11,4 +11,15 @@
       TZ = "Europe/London";
     };
   };
+  
+  serices.caddy.virtualHosts = {
+    "http://mealie.zinetin.me".extraConfig = ''
+      reverse_proxy 127.0.0.1:9000 {
+        header_up X-Forwarded-Proto https
+        transport http {
+          read_timeout 1m
+        }
+      }
+    '';
+  };
 }

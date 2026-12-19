@@ -9,4 +9,13 @@
       MusicFolder = "/srv/media/music/Own";
     };
   };
+
+  services.caddy.virtualHosts = {
+    "http://music.zinetin.me".extraConfig = ''
+      redir https://navidrome.zinetin.me{uri} permanent
+    '';
+    "http://navidrome.zinetin.me".extraConfig = ''
+      reverse_proxy 127.0.0.1:4533
+    '';
+  };
 }

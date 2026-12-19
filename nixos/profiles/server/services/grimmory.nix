@@ -15,4 +15,14 @@
   systemd.services.grimmory.serviceConfig.BindPaths = [
     "/srv/media/library:/books"
   ];
+
+  services.caddy.virtualHosts = {
+    "http://grimmory.zinetin.me".extraConfig = ''
+      reverse_proxy 127.0.0.1:6060
+    '';
+    "http://books.zinetin.me".extraConfig = ''
+      redir https://grimmory.zinetin.me{uri} permanent
+    '';
+
+  };
 }

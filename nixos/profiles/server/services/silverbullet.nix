@@ -7,4 +7,16 @@
     listenAddress = "127.0.0.1";
     listenPort = 3000;
   };
+
+  services.caddy.virtualHosts = {
+    "http://silverbullet.zinetin.me".extraConfig = ''
+      reverse_proxy 127.0.0.1:3000 {
+        header_up X-Forwarded-Proto https
+      }
+    '';
+    "http://notes.zinetin.me".extraConfig = ''
+      redir https://silverbullet.zinetin.me{uri} permanent
+    '';
+
+  };
 }
