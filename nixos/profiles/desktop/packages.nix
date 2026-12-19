@@ -3,7 +3,7 @@
 {
   environment.systemPackages = with pkgs; [
     anydesk
-    handbreak
+    handbrake
     hyprland
     inputs.zen-browser.packages."${pkgs.stdenv.hostPlatform.system}".default
     kdePackages.ark
