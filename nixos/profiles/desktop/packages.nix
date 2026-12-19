@@ -18,11 +18,8 @@
     kdePackages.qtsvg
     libsForQt5.qtstyleplugin-kvantum
     ly
-<<<<<<< Updated upstream
     mpv
-=======
     makemkv
->>>>>>> Stashed changes
     os-prober
     pulseaudio
     qt6.qtmultimedia
