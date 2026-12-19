@@ -5,11 +5,13 @@
     ./caddy.nix
     ./cloudflared.nix
     ./grimmory.nix
+    ./jellyfin.nix
     ./kavita.nix
     ./mealie.nix
     ./navidrome.nix
     ./nextcloud.nix
     ./silverbullet.nix
+    ./tailscale.nix
   ];
 
   # Music and books live outside the apps' own state folders.

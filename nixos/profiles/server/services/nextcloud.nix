@@ -2,6 +2,9 @@
 
 let
   domain = "cloud.zinetin.me";
+
+  # CHANGE THIS to your server's full name from the Tailscale admin page.
+  tailscaleDomain = "z-ionos.tail1234.ts.net";
 in
 {
   services.nextcloud = {
@@ -17,6 +20,8 @@ in
     configureRedis = true;
 
     settings = {
+      # cloud.zinetin.me is added automatically.
+      trusted_domains = [ tailscaleDomain ];
       trusted_proxies = [ "127.0.0.1" ];
       overwriteprotocol = "https";
       default_phone_region = "GB";
@@ -34,7 +39,8 @@ in
     }
   ];
 
+  # Public access through Cloudflare. The Tailscale address is in tailscale.nix.
   services.caddy.virtualHosts."http://${domain}".extraConfig = ''
     reverse_proxy 127.0.0.1:8081
   '';
-}
+} 
