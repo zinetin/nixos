@@ -3,7 +3,7 @@
 let
   domain = "cloud.zinetin.me";
 
-  tailscaleDomain = "z-ionos.taila51bb9.ts.net.";
+  tailscaleDomain = "z-ionos.taila51bb9.ts.net";
 in
 {
   services.nextcloud = {
