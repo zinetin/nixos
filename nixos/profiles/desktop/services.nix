@@ -14,6 +14,8 @@
       wireplumber.enable = true;
     };
 
+    tailscale.enable = true;
+
     gnome.gnome-keyring.enable = true;
 
     libinput.enable = true;

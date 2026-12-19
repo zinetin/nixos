@@ -12,7 +12,7 @@
     };
   };
   
-  serices.caddy.virtualHosts = {
+  services.caddy.virtualHosts = {
     "http://mealie.zinetin.me".extraConfig = ''
       reverse_proxy 127.0.0.1:9000 {
         header_up X-Forwarded-Proto https

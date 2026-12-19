@@ -3,8 +3,7 @@
 let
   domain = "cloud.zinetin.me";
 
-  # CHANGE THIS to your server's full name from the Tailscale admin page.
-  tailscaleDomain = "z-ionos.tail1234.ts.net";
+  tailscaleDomain = "z-ionos.taila51bb9.ts.net.";
 in
 {
   services.nextcloud = {
