@@ -10,6 +10,7 @@
     ./mealie.nix
     ./navidrome.nix
     ./nextcloud.nix
+    ./odysseus.nix
     ./silverbullet.nix
     ./tailscale.nix
   ];
