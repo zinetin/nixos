@@ -28,7 +28,7 @@
     [ 
     ];
 
-  networking.firewall.interfaces."enp7s0" = {
+  networking.firewall.interfaces."eno1" = {
     allowedUDPPorts = [ 53 67 ];
     allowedTCPPorts = [ 53 ];
   };
