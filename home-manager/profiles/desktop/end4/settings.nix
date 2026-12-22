@@ -18,6 +18,8 @@ in
         bottom = false;
         cornerstyle = 1;
       };
+
+      lock.launchOnStartup = true;
     };
 
     extraConfigFiles = lib.mapAttrs'
