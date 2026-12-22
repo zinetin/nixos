@@ -10,7 +10,7 @@
   ];
 
   wsl.enable = true;
-  wsl.defaultUser = "zinetin";
+  wsl.defaultUser = "szintrin";
 
   zramSwap.enable = lib.mkForce false;
 }
