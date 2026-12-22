@@ -11,7 +11,7 @@ in
     settings = lib.recursiveUpdate (lib.importJSON ./end4-config.json) {
       background = {
         wallpaperPath = "${wallpapers}/paint-skyline.webp";
-        background.widgets.weather.enable = true;
+        widgets.weather.enable = true;
       };
       bar = {
         vertical = true;
