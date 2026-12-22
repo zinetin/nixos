@@ -42,4 +42,8 @@ in
   services.caddy.virtualHosts."http://${domain}".extraConfig = ''
     reverse_proxy 127.0.0.1:8081
   '';
+
+  systemd.services.tailscale-apps.script = lib.mkAfter ''
+    tailscale serve --bg --https=443 http://127.0.0.1:8081
+  '';
 } 

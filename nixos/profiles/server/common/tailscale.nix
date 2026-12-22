@@ -45,9 +45,6 @@
       fi
 
       tailscale serve reset
-      tailscale serve --bg --https=443  http://127.0.0.1:8081
-      tailscale serve --bg --https=8443 http://127.0.0.1:4533
-      tailscale serve --bg --https=8444 http://127.0.0.1:8096
     '';
   };
 }
