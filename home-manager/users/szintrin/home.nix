@@ -5,8 +5,8 @@
   [
   ];
 
-  home.username = "zinetin";
-  home.homeDirectory = "/home/zinetin";
+  home.username = "szintrin";
+  home.homeDirectory = "/home/szintrin";
 
 
   home.stateVersion = "25.05";

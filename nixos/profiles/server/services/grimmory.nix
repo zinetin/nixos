@@ -25,4 +25,9 @@
     '';
 
   };
+
+  systemd.tmpfiles.rules = [
+    "d /srv/media/library  0755 grimmory grimmory -"
+    "d /srv/media/bookdrop 0755 grimmory grimmory -"
+  ];
 }

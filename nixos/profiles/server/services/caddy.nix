@@ -16,11 +16,5 @@
         trusted_proxies static 127.0.0.1/32
       }
     '';
-
-    virtualHosts = {
-      "http://notes.zinetin.me".extraConfig = ''
-        redir https://silverbullet.zinetin.me{uri} permanent
-      '';
-    };
   };
 }

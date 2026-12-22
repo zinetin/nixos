@@ -31,11 +31,4 @@
     "/share/applications" 
     "/share/xdg-desktop-portal" 
   ];
-
-  # Enable docker
-  virtualisation.docker = {
-    enable = true;
-    enableOnBoot = true;
-  };
-
 }

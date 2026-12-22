@@ -1,11 +1,17 @@
 {config, pkgs, inputs, ...}:
-
+let
+  keys = [
+    "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOhkkem+RS3FQXS8GqgRVn2Hf/P3nAoCekchbM06V1Uf szintrin@z-hp255"
+    "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMoXetgB6ICEGzwm1xz5JfqqTSlpPRYEsKjSt5cLua6Z szintrin@phone"
+  ];
+in
 {
+
   home-manager = {
     useGlobalPkgs = true;
     useUserPackages = true;
     extraSpecialArgs = {inherit inputs; };
-    users.zinetin = import ../../home-manager/users/zinetin/home.nix;
+    users.szintrin = import ../../home-manager/users/szintrin/home.nix;
     users.iridium = import ../../home-manager/users/iridium/home.nix;
     sharedModules = [
       ../../home-manager/common/home.nix
@@ -16,13 +22,17 @@
   security.sudo.wheelNeedsPassword = false;
 
   # Define users
-  users.users.zinetin = {
+  users.users.szintrin = {
     isNormalUser = true;
-    extraGroups = [ "wheel" "networkmanager" "video" "input" "docker" "libvirtd" "kvm" "plugdev" "cdrom" ];
+    extraGroups = [ "wheel" "networkmanager" "video" "input" "libvirtd" "kvm" "plugdev" "cdrom" ];
+    openssh.authorizedKeys.keys = keys;
   };
 
   users.users.iridium = {
     isNormalUser = true;
-    extraGroups = [ "wheel" "networkmanager" "video" "input" "docker" ]; # Enable ‘sudo’ for the user.
+    extraGroups = [ "wheel" "networkmanager" "video" "input" ]; # Enable ‘sudo’ for the user.
+    openssh.authorizedKeys.keys = keys;
   };
+
+  users.users.root.openssh.authorizedKeys.keys = keys;
 }

@@ -21,9 +21,5 @@
 
   #ooga booga special thingy that you SHOULN'T CHANGE UNLESS YOU NEED TO
   system.stateVersion = "26.05"; # Did you read the comment?
-
-  users.users.zinetin.openssh.authorizedKeys.keys = [
-    "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOhkkem+RS3FQXS8GqgRVn2Hf/P3nAoCekchbM06V1Uf zinetin@z-hp255"
-  ];
 }
 

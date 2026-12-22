@@ -127,6 +127,18 @@
           home-manager.nixosModules.home-manager
         ];
       };
+
+# Dell optiplex from PC. 
+      z-optiplex = nixpkgs.lib.nixosSystem {
+        system = "x86_64-linux";
+        specialArgs = { inherit inputs; };
+        modules = [
+          ./nixos/hosts/z-optiplex/configuration.nix
+          inputs.disko.nixosModules.disko
+          home-manager.nixosModules.home-manager
+        ];
+      };
+
     };
   };
 }

@@ -4,12 +4,16 @@
   imports = [
     (modulesPath + "/profiles/qemu-guest.nix")
 
+    ./disk.nix
     ./hardware-configuration.nix
+    ./services.nix
 
     ../../profiles/server/configuration.nix
   ];
 
   networking.hostName = "z-ionos";
+
+  systemd.tmpfiles.rules = [ "d /var/lib/secrets 0700 root root -" ];
 
   networking.useNetworkd = true;
   networking.useDHCP = false;

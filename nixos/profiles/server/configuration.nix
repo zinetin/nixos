@@ -5,11 +5,10 @@
   [
     ../../common/configuration.nix
 
-    ./services/default.nix
-
     ./packages.nix
     ./services.nix
     ./users.nix
+    ./common/configuration.nix
   ];
 
   nix.gc = {

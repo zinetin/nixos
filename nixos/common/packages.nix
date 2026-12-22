@@ -4,7 +4,6 @@
   # Programs
   environment.systemPackages = with pkgs; [
     bash
-    bridge-utils
     curl
     dnsmasq
     ffmpeg
