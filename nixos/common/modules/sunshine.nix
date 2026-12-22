@@ -8,7 +8,7 @@
     openFirewall = false;  # Tailscale only, below
 
     settings = {
-      capture = "kms";                # capture straight from the GPU; skips the portal
+      capture = "wlr";                # capture straight from the GPU; skips the portal
       encoder = "nvenc";              # use the NVIDIA encoder
       origin_web_ui_allowed = "wan";  # allow the settings page over Tailscale
     };
