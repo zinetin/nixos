@@ -1,1 +1,7 @@
-{ }
+{...}:
+
+{
+  imports = [
+    ../common/configuration.nix
+  ];
+}
