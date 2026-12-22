@@ -1,4 +1,4 @@
-{ ... }:
+{ config, lib, ... }:
 
 {
   services.sunshine = {
@@ -7,6 +7,7 @@
     capSysAdmin = true;    # needed to capture the screen on Wayland
     openFirewall = false;  # Tailscale only, below
   };
+
 
   networking.firewall.interfaces.tailscale0 = {
     allowedTCPPorts = [ 47984 47989 47990 48010 ];

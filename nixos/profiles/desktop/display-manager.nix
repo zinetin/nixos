@@ -69,6 +69,12 @@ in
       ];
       theme = "sddm-astronaut-theme";
     };
+
+    autoLogin = lib.mkIf (config.desktop == "end4") {
+      enable = true;
+      user = "szintrin";
+    };
+    defaultSession = lib.mkIf (config.desktop == "end4") "hyprland";
   };
 
 #  services.displayManager.ly = {
