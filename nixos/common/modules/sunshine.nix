@@ -8,13 +8,6 @@
     openFirewall = false;  # Tailscale only, below
   };
 
-  services.displayManager = lib.mkIf (config.desktop == "end4") {
-    autoLogin = {
-      enable = true;
-      user = "szintrin";
-    };
-    defaultSession = "hyprland";   # the name from step 1
-  };
 
   networking.firewall.interfaces.tailscale0 = {
     allowedTCPPorts = [ 47984 47989 47990 48010 ];

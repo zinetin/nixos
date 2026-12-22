@@ -24,6 +24,15 @@ in
     desktopManager.cinnamon.enable = config.desktop == "cinnamon";
   };
 
+  services.displayManager = lib.mkIf (config.desktop == "end4") {
+    autoLogin = {
+      enable = true;
+      user = "szintrin";
+    };
+    defaultSession = "hyprland";   # the name from step 1
+  };
+
+
 # Hopefully get rid of animations in cosmic
   nixpkgs.overlays = [
     (final: prev: {
