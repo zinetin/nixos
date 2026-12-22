@@ -102,15 +102,6 @@ in
       services.tlp.enable                   = lib.mkForce false;
       powerManagement.cpuFreqGovernor       = lib.mkForce "performance";
 
-      # ── Remote admin ───────────────────────────────────────────────────
-      services.openssh = {
-        enable = true;
-        settings = {
-          PasswordAuthentication = true;   # add your key to users.users.<you>.openssh.authorizedKeys.keys
-          PermitRootLogin = "no";
-        };
-      };
-
       networking.firewall.allowedTCPPorts = [ port ];
 
       environment.systemPackages = [ java gtnhCmd pkgs.tmux pkgs.htop ];

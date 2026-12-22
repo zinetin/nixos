@@ -1,6 +1,5 @@
 { ... }:
 
-in
 {
   # Navidrome runs on z-optiplex. Cloudflare still arrives here,
   # and Caddy passes it on over Tailscale.

@@ -6,13 +6,6 @@
     openFirewall = true; # allows faster direct connections
   };
 
-  # Private HTTPS addresses, only reachable from your own Tailscale devices:
-  #   https://<full name>        Nextcloud
-  #   https://<full name>:8443   Navidrome
-  #   https://<full name>:8444   Jellyfin
-  #
-  # Needs MagicDNS and HTTPS Certificates turned on in the Tailscale admin page.
-  # After the first "tailscale up", run: systemctl restart tailscale-apps
   systemd.services.tailscale-apps = {
     description = "Share apps over Tailscale";
     wantedBy = [ "multi-user.target" ];

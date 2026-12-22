@@ -5,8 +5,8 @@
     ./disk.nix
     ./hardware-configuration.nix
     ./services.nix
+    ./storage.nix
 
-    ../../common/configuration.nix
     ../../profiles/server/configuration.nix
   ];
 
