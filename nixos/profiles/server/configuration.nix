@@ -8,6 +8,7 @@
     ./packages.nix
     ./services.nix
     ./users.nix
+    ./common/configuration.nix
   ];
 
   nix.gc = {
