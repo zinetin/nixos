@@ -3,7 +3,6 @@ let
   keys = [
     "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOhkkem+RS3FQXS8GqgRVn2Hf/P3nAoCekchbM06V1Uf szintrin@z-hp255"
     "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIMoXetgB6ICEGzwm1xz5JfqqTSlpPRYEsKjSt5cLua6Z szintrin@phone"
-    "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIPLYVoy3DViHQWFbk/y5e/K85gQjQQ9rXAe4ibI7L6R szintrin@z-optiplex"
   ];
 in
 {
