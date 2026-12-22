@@ -13,6 +13,8 @@
 
   networking.hostName = "z-ionos";
 
+  systemd.tmpfiles.rules = [ "d /var/lib/secrets 0700 root root -" ];
+
   networking.useNetworkd = true;
   networking.useDHCP = false;
 
