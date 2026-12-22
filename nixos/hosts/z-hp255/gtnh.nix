@@ -125,4 +125,43 @@ in
       services.displayManager.sddm.enable             = lib.mkForce false;
       services.displayManager.gdm.enable              = lib.mkForce false;
       services.displayManager.cosmic-greeter.enable   = lib.mkForce false;
-      services.xserver.displayManager.lightdm.enable  = lib.mkForce
+      services.xserver.displayManager.lightdm.enable  = lib.mkForce false;
+      services.desktopManager.cosmic.enable           = lib.mkForce false;
+      services.desktopManager.plasma6.enable          = lib.mkForce false;
+      services.desktopManager.cinnamon.enable         = lib.mkForce false;
+      programs.hyprland.enable                        = lib.mkForce false;
+
+      services.pipewire.enable  = lib.mkForce false;
+      hardware.bluetooth.enable = lib.mkForce false;
+      services.printing.enable  = lib.mkForce false;
+      services.flatpak.enable   = lib.mkForce false;
+
+      services.logind.settings.Login = {
+        HandleLidSwitch              = "ignore";
+        HandleLidSwitchExternalPower = "ignore";
+        HandleLidSwitchDocked        = "ignore";
+      };
+      systemd.targets.sleep.enable        = false;
+      systemd.targets.suspend.enable      = false;
+      systemd.targets.hibernate.enable    = false;
+      systemd.targets.hybrid-sleep.enable = false;
+
+      services.power-profiles-daemon.enable = lib.mkForce false;
+      services.tlp.enable                   = lib.mkForce false;
+      powerManagement.cpuFreqGovernor       = lib.mkForce "performance";
+
+      environment.systemPackages = [ pkgs.tmux pkgs.htop ];
+
+      # Start at boot, with the full memory and no CPU limits
+      systemd.services.gtnh = {
+        wantedBy = [ "multi-user.target" ];
+        serviceConfig = {
+          ExecStart = lib.mkForce (execStart "10G");
+          CPUWeight = lib.mkForce 100;
+          Nice      = lib.mkForce 0;
+          MemoryMax = lib.mkForce "infinity";
+        };
+      };
+    };
+  };
+}
