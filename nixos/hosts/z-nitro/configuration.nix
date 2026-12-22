@@ -8,7 +8,8 @@
       ./hardware-configuration.nix
 
       ../../profiles/desktop/configuration.nix
-      ../../common/vms.nix
+      ../../common/modules/vms.nix
+      ../../common/modules/sunshine.nix
     ];
 
   boot.loader = {

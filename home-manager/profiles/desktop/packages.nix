@@ -19,6 +19,7 @@
     krita
     libreoffice-qt-stable
     libnotify
+    moonlight-qt
     nicotine-plus
     noisetorch
     obsidian
