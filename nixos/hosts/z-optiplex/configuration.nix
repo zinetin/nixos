@@ -2,12 +2,13 @@
 
 {
   imports = [
+    ./disk.nix
+    ./hardware-configuration.nix
+    ./services.nix
+
     ../../common/configuration.nix
     ../../profiles/server/configuration.nix
     ../../profiles/server/storage/configuration.nix
-    
-    ./disk.nix
-    ./hardware-configuration.nix
   ];
 
   networking.hostName = "z-optiplex";

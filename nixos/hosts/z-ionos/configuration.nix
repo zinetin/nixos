@@ -6,6 +6,7 @@
 
     ./disk.nix
     ./hardware-configuration.nix
+    ./services.nix
 
     ../../profiles/server/configuration.nix
   ];
