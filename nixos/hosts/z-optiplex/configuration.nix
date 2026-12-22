@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ../../common/configuration.nix
     ../../profiles/server/configuration.nix
     ../../profiles/server/storage/configuration.nix
     
