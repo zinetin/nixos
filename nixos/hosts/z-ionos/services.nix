@@ -10,6 +10,7 @@
     ../../profiles/server/services/navidrome-proxy.nix
     ../../profiles/server/services/nextcloud.nix
     ../../profiles/server/services/odysseus.nix
+    ../../profiles/server/services/patzer.nix
     ../../profiles/server/services/silverbullet.nix
   ];
 }

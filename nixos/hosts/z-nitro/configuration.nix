@@ -8,9 +8,10 @@
       ./hardware-configuration.nix
 
       ../../profiles/desktop/configuration.nix
-      ../../common/modules/vms.nix
-      ../../common/modules/sunshine.nix
+      ../../common/modules/llama.cpp.nix
       ../../common/modules/ollama.nix
+      ../../common/modules/sunshine.nix
+      ../../common/modules/vms.nix
     ];
 
   boot.loader = {
