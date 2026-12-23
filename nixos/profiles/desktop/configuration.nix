@@ -12,6 +12,9 @@
     ./packages.nix
     ./services.nix
     ./users.nix
+
+
+    ./libinput-fix.nix
   ];
 
   boot = {
