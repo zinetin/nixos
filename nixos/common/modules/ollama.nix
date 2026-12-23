@@ -13,6 +13,11 @@
     };
   };
 
+  nix.settings = {
+    extra-substituters = [ "https://cache.nixos-cuda.org" ];
+    extra-trusted-public-keys = [ "cache.nixos-cuda.org:74DUi4Ye579gUqzH4ziL9IyiJBlDpMRn9MBN8oNan9M=" ];
+  };
+
   # Ollama has no login of its own, so only allow it over Tailscale
   networking.firewall.interfaces.tailscale0.allowedTCPPorts = [ 11434 ];
 }
