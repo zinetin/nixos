@@ -10,6 +10,7 @@
       ../../profiles/desktop/configuration.nix
       ../../common/modules/vms.nix
       ../../common/modules/sunshine.nix
+      ../../common/modules/ollama.nix
     ];
 
   boot.loader = {
