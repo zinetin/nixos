@@ -7,6 +7,7 @@ in
 {
   virtualisation.oci-containers.containers.patzer = {
     image = "ghcr.io/sikamikanikobg/patzer:latest";
+    user = "7001:7001";   # its own ID, so its files don't belong to anyone else
     volumes = [ "${dir}:/app/data" ];
     environment = {
       HOST = "127.0.0.1";
@@ -15,13 +16,6 @@ in
     };
     # Host networking, so Patzer can reach the Ollama relay on 127.0.0.1
     extraOptions = [ "--network=host" "--memory=1g" ];
-  };
-
-  virtualisation.oci-containers.containers.patzer = {
-    image = "ghcr.io/sikamikanikobg/patzer:latest";
-    user = "7001:7001";   # its own ID, so its files don't belong to anyone else
-    volumes = [ "${dir}:/app/data" ];
-    # ... environment and extraOptions as before
   };
 
   systemd.tmpfiles.rules = [ "d ${dir} 0750 7001 7001 -" ];  # Patzer only accepts local Ollama addresses, so relay
