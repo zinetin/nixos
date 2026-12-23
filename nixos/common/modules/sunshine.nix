@@ -11,6 +11,7 @@
       capture = "wlr";                # capture straight from the GPU; skips the portal
       encoder = "nvenc";              # use the NVIDIA encoder
       origin_web_ui_allowed = "wan";  # allow the settings page over Tailscale
+      key_rightalt_to_key_win = "enabled";
     };
   };
 
