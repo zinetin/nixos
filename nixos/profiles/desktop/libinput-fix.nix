@@ -14,7 +14,7 @@
             owner = "libinput";
             repo = "libinput";
             rev = version;
-            hash = sha256-LwAxnx+/nnWavsEXnmYxHkxHukm/wvupmS5enK2ShaA=;
+            hash = "sha256-LwAxnx+/nnWavsEXnmYxHkxHukm/wvupmS5enK2ShaA=";
           };
         });
       in {
