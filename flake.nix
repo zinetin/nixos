@@ -114,7 +114,7 @@
         modules = [
           ./nixos/hosts/z-nitro-wsl/configuration.nix
           home-manager.nixosModules.home-manager
-          nix-wsl.nixosModules.default
+          nixos-wsl.nixosModules.default
         ];
       };
 
@@ -125,7 +125,7 @@
         modules = [
           ./nixos/hosts/z-dads-wsl/configuration.nix
           home-manager.nixosModules.home-manager
-          nix-wsl.nixosModules.default
+          nixos-wsl.nixosModules.default
         ];
       };
 
