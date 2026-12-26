@@ -117,6 +117,19 @@
           nix-wsl.nixosModules.default
         ];
       };
+
+    # Dad's pc
+      z-dads-wsl = nixpkgs.lib.nixosSystem {
+        system = "x86_64-linux";
+        specialArgs = { inherit inputs; };
+        modules = [
+          ./nixos/hosts/z-dads-wsl/configuration.nix
+          home-manager.nixosModules.home-manager
+          nix-wsl.nixosModules.default
+        ];
+      };
+
+
 # IONOS VPS
       z-ionos = nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
