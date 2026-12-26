@@ -113,8 +113,8 @@
         specialArgs = { inherit inputs; };
         modules = [
           ./nixos/hosts/z-nitro-wsl/configuration.nix
-          nix-flatpak.nixosModules.nix-flatpak
           home-manager.nixosModules.home-manager
+          nix-wsl.nixosModules.default
         ];
       };
 # IONOS VPS
