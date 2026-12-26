@@ -2,7 +2,6 @@
 
 {
   services.tailscale = {
-    enable = true;
     openFirewall = true; # allows faster direct connections
   };
 
