@@ -5,7 +5,7 @@
   users.users.ncsftp = {
     isSystemUser = true;
     group = "ncsftp";
-    extraGroups = [ "users" ]
+    extraGroups = [ "users" ];
     home = "/srv/storage/nextcloud";
     shell = "${pkgs.shadow}/bin/nologin";
     openssh.authorizedKeys.keys = [
