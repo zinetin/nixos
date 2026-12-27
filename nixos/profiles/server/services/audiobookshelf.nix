@@ -9,7 +9,7 @@
     networking.firewall.interfaces.tailscale0.allowedTCPPorts = [ 13378 ];
   }
 
-  users.users.audiobookshelf.extraGroupd = [ "users" ];
+  users.users.audiobookshelf.extraGroups = [ "users" ];
 
   systemd.services.audiobookshelf.unitConfig.RequiresMountsFor = "/srv/media";
 
