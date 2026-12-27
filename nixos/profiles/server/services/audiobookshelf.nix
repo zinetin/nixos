@@ -7,7 +7,7 @@
     port = 13378;
 
     networking.firewall.interfaces.tailscale0.allowedTCPPorts = [ 13378 ];
-  }
+  };
 
   users.users.audiobookshelf.extraGroups = [ "users" ];
 
