@@ -15,6 +15,6 @@
   systemd.services.audiobookshelf.unitConfig.RequiresMountsFor = "/srv/media";
 
   systemd.services.tailscale-apps.script = lib.mkAfter ''
-    tailscale serve --bg --https=8444 http://127.0.0.1:4533
+    tailscale serve --bg --https=8444 http://127.0.0.1:13378
   '';
 }
