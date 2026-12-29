@@ -14,6 +14,11 @@
       wireplumber.enable = true;
     };
 
+    logind.settings.Login = {
+      HandleLidSwitchExternalPower = "ignore";
+      HandleLidSwitchDocked        = "ignore";
+    };
+
     gnome.gnome-keyring.enable = true;
 
     libinput.enable = true;
