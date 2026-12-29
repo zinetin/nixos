@@ -17,6 +17,13 @@ in
         vertical = true;
         bottom = false;
         cornerstyle = 1;
+        weather = {
+          enable = true;
+          enableGPS = false;              # don't use your real location
+          city = "52.6299666,-1.0473563";
+          useUSCS = false;                # °C and km/h rather than °F
+          fetchInterval = 10;             # minutes between updates
+        };
       };
 
       lock.launchOnStartup = true;
