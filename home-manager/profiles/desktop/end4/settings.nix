@@ -25,5 +25,8 @@ in
     extraConfigFiles = lib.mapAttrs'
       (name: _: lib.nameValuePair "hypr/custom/${name}" (./hypr + "/${name}"))
       (builtins.readDir ./hypr);
+      // {
+        "hypr/hypridle.conf" = ./hypridle.conf;
+      };
   };
 }
