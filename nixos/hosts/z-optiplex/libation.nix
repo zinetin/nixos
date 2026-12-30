@@ -1,6 +1,8 @@
 { pkgs, ... }:
 
 {
+  environment.systemPackages = [ pkgs.libation ];
+  
   # Checks your Audible accounts for new books and downloads them,
   # every night at about 03:30.
   systemd.services.libation = {
@@ -19,12 +21,12 @@
       UMask = "0002";              # downloaded books stay group-writable
       Nice = 10;                   # gives way to Jellyfin and the rest
       IOSchedulingClass = "idle";
-      TimeoutStartSec = "6h";
+      TimeoutStartSec = "infinity";
     };
 
     script = ''
       libationcli scan
-      libationcli liberate --limit-gb 20
+      libationcli liberate
     '';
   };
 
