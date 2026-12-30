@@ -4,6 +4,7 @@
   imports = [
     ./disk.nix
     ./hardware-configuration.nix
+    ./libation.nix
     ./services.nix
     ./storage.nix
 
