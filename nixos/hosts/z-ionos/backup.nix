@@ -32,6 +32,11 @@ in
     calendar = "*-*-* 03:30";
   };
 
+  # z-hp255 may copy this folder, read-only, and do nothing else
+  users.users.root.openssh.authorizedKeys.keys = [
+    ''command="${pkgs.rrsync}/bin/rrsync -ro /var/lib/restic/",restrict ssh-ed25519 AAAA... root@z-hp255 backup-pull''
+  ];
+
   # Small app data. The apps are paused for the minute or so this takes,
   # so their SQLite databases are copied cleanly.
   services.restic.backups.apps = common // {

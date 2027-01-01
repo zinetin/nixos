@@ -22,6 +22,11 @@ in
   systemd.services.restic-rest-server.unitConfig.RequiresMountsFor = "/srv/storage";
   networking.firewall.interfaces.tailscale0.allowedTCPPorts = [ 8000 ];
 
+    # z-hp255 may copy this folder, read-only, and do nothing else
+  users.users.root.openssh.authorizedKeys.keys = [
+    ''command="${pkgs.rrsync}/bin/rrsync -ro /var/lib/restic/",restrict ssh-ed25519 AAAA... root@z-hp255 backup-pull''
+  ];
+
   services.restic.backups.apps = common // {
     paths = [
       "/var/lib/secrets"
