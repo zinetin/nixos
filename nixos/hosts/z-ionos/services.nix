@@ -5,6 +5,7 @@
     ../../profiles/server/services/caddy.nix
     ../../profiles/server/services/cloudflared.nix
     ../../profiles/server/services/grimmory.nix
+    ../../profiles/server/services/homarr.nix
     ../../profiles/server/services/kavita.nix
     ../../profiles/server/services/mealie.nix
     ../../profiles/server/services/navidrome-proxy.nix
