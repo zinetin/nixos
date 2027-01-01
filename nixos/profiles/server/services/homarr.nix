@@ -8,6 +8,17 @@
     environmentFiles = [ "/var/lib/secrets/homarr.env" ];
   };
 
+  services.caddy.virtualHosts."http://h.zinetin.me".extraConfig = ''
+    bind 100.74.154.63
+    redir https://z-ionos.taila51bb9.ts.net:8447{uri}
+  '';
+  networking.firewall.interfaces.tailscale0.allowedTCPPorts = [ 80 ];
+
+  systemd.services.caddy = {
+    after = [ "tailscaled.service" ];
+    wants = [ "tailscaled.service" ];
+  };
+
   systemd.tmpfiles.rules = [ "d /var/lib/homarr 0750 root root -" ];
 
   # https://z-optiplex.taila51bb9.ts.net:8448
