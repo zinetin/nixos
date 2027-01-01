@@ -13,5 +13,6 @@
     ../../profiles/server/services/odysseus.nix
     ../../profiles/server/services/patzer.nix
     ../../profiles/server/services/silverbullet.nix
+    ../../profiles/server/services/tsidp.nix
   ];
 }
