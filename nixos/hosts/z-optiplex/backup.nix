@@ -24,7 +24,7 @@ in
 
     # z-hp255 may copy this folder, read-only, and do nothing else
   users.users.root.openssh.authorizedKeys.keys = [
-    ''command="${pkgs.rrsync}/bin/rrsync -ro /var/lib/restic/",restrict ssh-ed25519 AAAA... root@z-hp255 backup-pull''
+    ''command="${pkgs.rrsync}/bin/rrsync -ro /var/lib/restic/",restrict ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJiPeEOiQ8U9ZW1k0HpfOUn+8pFaJfs0ojie1IruL5Ei root@z-hp255 backup-pull''
   ];
 
   services.restic.backups.apps = common // {
