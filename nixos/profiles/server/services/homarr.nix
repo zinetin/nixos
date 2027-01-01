@@ -9,7 +9,7 @@
   };
 
   services.caddy.virtualHosts."http://h.zinetin.me".extraConfig = ''
-    bind 100.74.154.63
+    bind 100.74.154.83
     redir https://z-ionos.taila51bb9.ts.net:8447{uri}
   '';
   networking.firewall.interfaces.tailscale0.allowedTCPPorts = [ 80 ];
