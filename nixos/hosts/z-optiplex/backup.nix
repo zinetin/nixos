@@ -2,7 +2,7 @@
 
 let
   common = {
-    repository = "rest:http://100.74.154.63:8000/z-optiplex/";   # z-ionos
+    repository = "rest:http://100.74.154.83:8000/z-optiplex/";   # z-ionos
     passwordFile = "/var/lib/secrets/restic-password";
     environmentFile = "/var/lib/secrets/restic-rest.env";
     initialize = true;
