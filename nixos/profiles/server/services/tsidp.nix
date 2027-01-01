@@ -15,5 +15,5 @@
     };
   };
 
-  systemd.tmpfiles.rules = [ "d /var/lib/tsidp 0700 root root -" ];
+  systemd.tmpfiles.rules = [ "d /var/lib/tsidp 0700 1001 1001 -" ];
 }
