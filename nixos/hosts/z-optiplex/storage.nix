@@ -18,6 +18,11 @@
     "d /srv/media/videos 0755 szintrin users -"
     "d /srv/media/audiobooks 0755 szintrin users -"
     "d /srv/media/podcasts 0755 szintrin users -"
+    "d '/srv/media/videos/Films'       2775 szintrin users -"
+    "d '/srv/media/videos/Anime Films' 2775 szintrin users -"
+    "d '/srv/media/videos/Shows'       2775 szintrin users -"
+    "d '/srv/media/videos/Anime'       2775 szintrin users -"
+    "d '/srv/media/videos/Unsorted'    2775 szintrin users -"
   ];
 
   # Don't start the apps against empty folders if a drive is missing
