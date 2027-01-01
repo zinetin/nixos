@@ -1,4 +1,4 @@
-{ ... }:
+{ lib, ... }:
 
 {
   # Logins are kept in SilverBullet's own data folder, so none are set here.
