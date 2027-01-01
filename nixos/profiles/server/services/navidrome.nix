@@ -6,7 +6,7 @@
     settings = {
       Address = "0.0.0.0";
       Port = 4533;
-      MusicFolder = "/srv/media/music/Current";
+      MusicFolder = "/srv/media/music/Main";
     };
   };
 
