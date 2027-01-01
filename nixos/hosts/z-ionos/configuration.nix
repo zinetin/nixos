@@ -4,6 +4,7 @@
   imports = [
     (modulesPath + "/profiles/qemu-guest.nix")
 
+    ./backup.nix
     ./disk.nix
     ./hardware-configuration.nix
     ./services.nix

@@ -2,6 +2,7 @@
 
 {
   imports = [
+    ./backup.nix
     ./disk.nix
     ./hardware-configuration.nix
     ./libation.nix
