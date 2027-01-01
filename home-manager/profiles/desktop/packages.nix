@@ -1,13 +1,13 @@
 {config, pkgs, inputs, ...}:
 
 let
-  themeJar = pkgs.requireFile {
+  themedJar = pkgs.requireFile {
     name = "bitwig.jar";
     url = "theme";
     hash = "sha256-iORmrNcxdp18Bl42JwrHLxqze5wmE9yZWkK4+tufhrY=";
   };
 
-  bitwig-studio = pkgs.bitwig-studio6.overrideAttrs (_: {
+  bitwig-studio = pkgs.bitwig-studio6.overrideAttrs (old: {
     version = "6.1";
     src = pkgs.fetchurl {
       name = "bitwig-studio-6.1.deb";
