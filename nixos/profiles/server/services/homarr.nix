@@ -8,10 +8,6 @@
     environmentFiles = [ "/var/lib/secrets/homarr.env" ];
   };
 
-  services.caddy.virtualHosts."http://h.zinetin.me:8090".extraConfig = ''
-    redir https://z-ionos.taila51bb9.ts.net:8447{uri}
-  '';
-
   networking.firewall.interfaces.tailscale0.allowedTCPPorts = [ 80 ];
 
   systemd.services.caddy = {
@@ -21,9 +17,7 @@
 
   systemd.tmpfiles.rules = [ "d /var/lib/homarr 0750 root root -" ];
 
-  # https://z-optiplex.taila51bb9.ts.net:8448
   systemd.services.tailscale-apps.script = lib.mkAfter ''
     tailscale serve --bg --https=8447 http://127.0.0.1:7575
-    tailscale serve --bg --http=80 http://127.0.0.1:7575
   '';
 }
