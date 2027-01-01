@@ -17,6 +17,10 @@
     "http://notes.zinetin.me".extraConfig = ''
       redir https://silverbullet.zinetin.me{uri} permanent
     '';
-
   };
+
+  systemd.services.tailscale-apps.script = lib.mkAfter ''
+    tailscale serve --bg --https=8449 http://127.0.0.1:3000
+  '';
+
 }
